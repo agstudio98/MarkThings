@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio - MarkThings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-logo">
+            <span>M</span><span>A</span><span>R</span><span>K</span><span>T</span><span>H</span><span>I</span><span>N</span><span>G</span><span>S</span>
+        </div>
+        <div class="loader-line"></div>
+        <div class="loader-percent">0%</div>
+    </div>
+
+    <!-- Three.js Canvas Background -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-text="MARKTHINGS">MARKTHINGS</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="portfolio.html" class="active">Portafolio</a></li>
+                <li><a href="contactanos.html">Contáctanos</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">NUESTRO TRABAJO</div>
+            <h1 class="hero-title">
+                <span class="title-line"><span class="title-inner">NUESTRO</span></span>
+                <span class="title-line hollow"><span class="title-inner">PORTAFOLIO</span></span>
+            </h1>
+            <p class="hero-description">
+                Trabajos destacados que definen nuestra creatividad y pasión por el diseño.
+            </p>
+        </div>
+    </section>
+
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery" id="portfolio">
+        <div class="gallery-container">
+            <div class="gallery-grid">
+                <!-- Portfolio Item 1 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">BRANDING</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Branding</span>
+                        <h3>Identidad Corporativa</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 2 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">WEB</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Diseño Web</span>
+                        <h3>Desarrollo Web</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 3 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">SOCIAL</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Redes Sociales</span>
+                        <h3>Campaña Social</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 4 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">REELS</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Video</span>
+                        <h3>Producción de Reels</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 5 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">PACK</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Diseño</span>
+                        <h3>Packaging Design</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 6 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">SEO</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Marketing</span>
+                        <h3>Optimización SEO</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 7 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">APP</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Mobile</span>
+                        <h3>Desarrollo App</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 8 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">CAMP</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Publicidad</span>
+                        <h3>Campaña Publicitaria</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 9 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">FOTO</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Fotografía</span>
+                        <h3>Fotografía de Marca</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 10 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">3D</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">3D</span>
+                        <h3>Modelado 3D</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 11 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">MOTION</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Animación</span>
+                        <h3>Motion Graphics</h3>
+                    </div>
+                </div>
+                <!-- Portfolio Item 12 -->
+                <div class="gallery-item reveal from-bottom">
+                    <div class="gallery-placeholder">IDENT</div>
+                    <div class="gallery-overlay">
+                        <span class="gallery-tag">Branding</span>
+                        <h3>Identidad Visual</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="portfolio-cta">
+        <div class="section-container">
+            <h2 class="section-title">¿LISTO PARA CREAR ALGO INCREÍBLE?</h2>
+            <p>Contáctanos y hagamos realidad tu proyecto</p>
+            <a href="contactanos.html" class="cta-button btn-primary"><span>Cotizar Proyecto</span></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">MARKTHINGS</div>
+                <div class="footer-tagline">Marketing para el Futuro</div>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contactanos.html">Contacto</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">LI</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MarkThings. Ag Studio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

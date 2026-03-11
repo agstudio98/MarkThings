@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - MarkThings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-logo">
+            <span>M</span><span>A</span><span>R</span><span>K</span><span>T</span><span>H</span><span>I</span><span>N</span><span>G</span><span>S</span>
+        </div>
+        <div class="loader-line"></div>
+        <div class="loader-percent">0%</div>
+    </div>
+
+    <!-- Three.js Canvas Background -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-text="MARKTHINGS">MARKTHINGS</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+                <li><a href="contactanos.html" class="active">Contáctanos</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">HABLEMOS</div>
+            <h1 class="hero-title">
+                <span class="title-line"><span class="title-inner">CONTÁCTANOS</span></span>
+                <span class="title-line hollow"><span class="title-inner">Y CREAMOS</span></span>
+            </h1>
+            <p class="hero-description">
+                Cuéntanos sobre tu proyecto y cotiza tu pedido. Estamos listos para ayudarte.
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="contact-form-section" id="contact">
+        <div class="contact-container">
+            <div class="contact-grid">
+                <!-- Contact Info -->
+                <div class="contact-info">
+                    <h2 class="contact-info-title">INFO DE CONTACTO</h2>
+                    <div class="contact-info-item">
+                        <span class="info-label">Email</span>
+                        <span class="info-value">hola@markthings.com</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="info-label">Teléfono</span>
+                        <span class="info-value">+54 11 1234-5678</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="info-label">Ubicación</span>
+                        <span class="info-value">Buenos Aires, Argentina</span>
+                    </div>
+                    <div class="contact-info-item">
+                        <span class="info-label">Horario</span>
+                        <span class="info-value">Lun - Vie: 9:00 - 18:00</span>
+                    </div>
+                    
+                    <div class="contact-social">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+
+                <!-- Contact Form -->
+                <div class="contact-form-wrapper">
+                    <h2 class="form-title">COTIZA TU PROYECTO</h2>
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Nombre Completo</label>
+                                <input type="text" id="name" name="name" required placeholder="Tu nombre">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" name="email" required placeholder="tu@email.com">
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="phone">Teléfono</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+54 9 11 1234-5678">
+                            </div>
+                            <div class="form-group">
+                                <label for="service">Servicio de Interés</label>
+                                <select id="service" name="service" required>
+                                    <option value="">Selecciona un servicio</option>
+                                    <option value="diseno-grafico">Diseño Gráfico</option>
+                                    <option value="branding">Branding</option>
+                                    <option value="redes">Manejo de Redes</option>
+                                    <option value="reels">Creación de Reels</option>
+                                    <option value="diseno-web">Diseño Web</option>
+                                    <option value="seo">SMO y SEO</option>
+                                    <option value="otro">Otro</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="budget">Presupuesto Estimado</label>
+                            <select id="budget" name="budget">
+                                <option value="">Selecciona un rango</option>
+                                <option value="menos-500">Menos de $500</option>
+                                <option value="500-1000">$500 - $1000</option>
+                                <option value="1000-2500">$1000 - $2500</option>
+                                <option value="2500-5000">$2500 - $5000</option>
+                                <option value="mas-5000">Más de $5000</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Describe tu Proyecto</label>
+                            <textarea id="message" name="message" rows="5" required placeholder="Cuéntanos sobre tu proyecto, objetivos y timeline..."></textarea>
+                        </div>
+                        <button type="submit" class="submit-button">
+                            <span>ENVIAR CONSULTA</span>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="section-container">
+            <h2 class="section-title">PREGUNTAS FRECUENTES</h2>
+            <div class="faq-grid">
+                <div class="faq-item reveal from-bottom">
+                    <h3 class="faq-question">¿Cuáles son los tiempos de entrega?</h3>
+                    <p class="faq-answer">Diseño básico: 5-7 días, Branding: 2-3 semanas, Diseño Web: 4-6 semanas.</p>
+                </div>
+                <div class="faq-item reveal from-bottom">
+                    <h3 class="faq-question">¿Qué incluye el servicio de branding?</h3>
+                    <p class="faq-answer">Nuestro servicio de branding incluye: logo, paleta de colores, tipografía, manual de marca y aplicaciones básicas.</p>
+                </div>
+                <div class="faq-item reveal from-bottom">
+                    <h3 class="faq-question">¿Cómo es el proceso de trabajo?</h3>
+                    <p class="faq-answer">1. Consulta inicial, 2. Propuesta y presupuesto, 3. Briefing, 4. Desarrollo, 5. Revisiones, 6. Entrega final.</p>
+                </div>
+                <div class="faq-item reveal from-bottom">
+                    <h3 class="faq-question">¿Aceptan pagos en cuotas?</h3>
+                    <p class="faq-answer">Sí, aceptamos pagos en cuotas a través de Mercado Pago, Transferencia, y principales tarjetas de crédito/débito.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">MARKTHINGS</div>
+                <div class="footer-tagline">Marketing para el Futuro</div>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contactanos.html">Contacto</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">LI</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MarkThings. Ag Studio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+

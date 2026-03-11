@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MarkThings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-trail"></div>
+
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-logo">
+            <span>M</span><span>A</span><span>R</span><span>K</span><span>T</span><span>H</span><span>I</span><span>N</span><span>G</span><span>S</span>
+        </div>
+        <div class="loader-line"></div>
+        <div class="loader-percent">0%</div>
+    </div>
+
+    <!-- Three.js Canvas Background -->
+    <canvas id="three-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo" data-text="MARKTHINGS">MARKTHINGS</a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="portfolio.html">Portafolio</a></li>
+                <li><a href="contactanos.html">Contáctanos</a></li>
+            </ul>
+            <div class="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-eyebrow">AGENCIA DE MARKETING DIGITAL</div>
+            <h1 class="hero-title">
+                <span class="title-line"><span class="title-inner">MARKETING</span></span>
+                <span class="title-line"><span class="title-inner">PARA EL</span></span>
+                <span class="title-line hollow"><span class="title-inner">FUTURO</span></span>
+            </h1>
+            <p class="hero-description">
+                Transformamos marcas con estrategias innovadoras, diseño de vanguardia y tecnología de última generación.
+            </p>
+            <div class="hero-actions">
+                <a href="contactanos.html" class="btn-primary"><span>Cotizar Proyecto</span></a>
+                <a href="portfolio.html" class="btn-secondary">Ver Portafolio</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number" data-count="500">0</span>
+                    <span class="stat-label">Proyectos</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="100">0</span>
+                    <span class="stat-label">Clientes</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number" data-count="5">0</span>
+                    <span class="stat-label">Años</span>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">Desliza</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Marquee Strip -->
+    <div class="marquee-strip">
+        <div class="marquee-track">
+            <div class="marquee-item">Diseño Gráfico</div>
+            <div class="marquee-item">Branding</div>
+            <div class="marquee-item">Redes Sociales</div>
+            <div class="marquee-item">Creación de Reels</div>
+            <div class="marquee-item">Diseño Web</div>
+            <div class="marquee-item">SEO & SMO</div>
+            <div class="marquee-item">Diseño Gráfico</div>
+            <div class="marquee-item">Branding</div>
+            <div class="marquee-item">Redes Sociales</div>
+            <div class="marquee-item">Creación de Reels</div>
+            <div class="marquee-item">Diseño Web</div>
+            <div class="marquee-item">SEO & SMO</div>
+        </div>
+    </div>
+
+    <!-- Founders Section -->
+    <section class="founders" id="founders">
+        <div class="section-container">
+            <h2 class="section-title">LOS FUNDADORES</h2>
+            <div class="founders-grid">
+                <div class="founder-card">
+                    <div class="founder-image-wrap">
+                        <div class="founder-placeholder">BM</div>
+                    </div>
+                    <h3 class="founder-name">Bruno Moldives</h3>
+                    <p class="founder-age">23 años</p>
+                    <p class="founder-bio">Estudiante universitario apasionado por el marketing digital y las estrategias de crecimiento de marcas. Su visión innovadora ha ayudado a múltiples empresas a posicionarse en el mercado.</p>
+                </div>
+                <div class="founder-card">
+                    <div class="founder-image-wrap">
+                        <div class="founder-placeholder">LP</div>
+                    </div>
+                    <h3 class="founder-name">Lucas Peralta</h3>
+                    <p class="founder-age">23 años</p>
+                    <p class="founder-bio">Estudiante universitario especializado en diseño gráfico y branding. Crea identidades visuales memorables que conectan con las audiencias target de cada marca.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="section-container">
+            <h2 class="section-title">NUESTROS SERVICIOS</h2>
+            <div class="services-grid">
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">01</span>
+                    <span class="service-icon">DG</span>
+                    <h3 class="service-title">Diseño Gráfico</h3>
+                    <p class="service-description">Creamos identidades visuales únicas que hacen que tu marca destaque en el mercado.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">02</span>
+                    <span class="service-icon">BR</span>
+                    <h3 class="service-title">Branding</h3>
+                    <p class="service-description">Desarrollamos estrategias de marca completas para posicionar tu negocio.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">03</span>
+                    <span class="service-icon">RS</span>
+                    <h3 class="service-title">Manejo de Redes</h3>
+                    <p class="service-description">Gestionamos tus redes sociales con contenido estratégico y actualizado.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">04</span>
+                    <span class="service-icon">RL</span>
+                    <h3 class="service-title">Creación de Reels</h3>
+                    <p class="service-description">Producimos contenido audiovisual viral para Instagram y TikTok.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">05</span>
+                    <span class="service-icon">WEB</span>
+                    <h3 class="service-title">Diseño Web</h3>
+                    <p class="service-description">Desarrollamos sitios web modernos, responsivos y optimizados.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+                <div class="service-card reveal from-bottom">
+                    <span class="service-number">06</span>
+                    <span class="service-icon">SEO</span>
+                    <h3 class="service-title">SMO y SEO</h3>
+                    <p class="service-description">Optimizamos tu presencia online para generar más tráfico cualificado.</p>
+                    <div class="service-arrow">→</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3D Features Section -->
+    <section class="features-3d" id="features">
+        <div class="section-container">
+            <h2 class="section-title">¿POR QUÉ ELEGIRNOS?</h2>
+            <div class="features-grid">
+                <div class="feature-card reveal from-bottom">
+                    <div class="feature-3d-container" id="feature-1"></div>
+                    <span class="feature-badge">Ventaja 01</span>
+                    <h3>Tiempo Récord</h3>
+                    <p>Entregamos proyectos en tiempo récord sin comprometer la calidad.</p>
+                </div>
+                <div class="feature-card reveal from-bottom">
+                    <div class="feature-3d-container" id="feature-2"></div>
+                    <span class="feature-badge">Ventaja 02</span>
+                    <h3>Mucha Experiencia</h3>
+                    <p>Años de experiencia en el sector del marketing digital.</p>
+                </div>
+                <div class="feature-card reveal from-bottom">
+                    <div class="feature-3d-container" id="feature-3"></div>
+                    <span class="feature-badge">Ventaja 03</span>
+                    <h3>Productos de Calidad</h3>
+                    <p>Garantizamos resultados excepcionales en cada proyecto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section class="brands" id="brands">
+        <div class="section-container">
+            <h2 class="section-title">MARCAS QUE CONFIAN EN NOSOTROS</h2>
+            <div class="brands-track">
+                <div class="brand-item">TECH<span>CORP</span></div>
+                <div class="brand-item">NOVA<span>LABS</span></div>
+                <div class="brand-item">CYBER<span>SPACE</span></div>
+                <div class="brand-item">FUTURE<span>WORKS</span></div>
+                <div class="brand-item">PULSE<span>STUDIO</span></div>
+                <div class="brand-item">TECH<span>CORP</span></div>
+                <div class="brand-item">NOVA<span>LABS</span></div>
+                <div class="brand-item">CYBER<span>SPACE</span></div>
+                <div class="brand-item">FUTURE<span>WORKS</span></div>
+                <div class="brand-item">PULSE<span>STUDIO</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Methods -->
+    <section class="payments" id="payments">
+        <div class="section-container">
+            <h2 class="section-title">MEDIOS DE PAGO</h2>
+            <div class="payments-grid">
+                <div class="payment-item">
+                    <span class="payment-icon">VISA</span>
+                    <span class="payment-label">Visa</span>
+                </div>
+                <div class="payment-item">
+                    <span class="payment-icon">MC</span>
+                    <span class="payment-label">Mastercard</span>
+                </div>
+                <div class="payment-item">
+                    <span class="payment-icon">AMEX</span>
+                    <span class="payment-label">American Express</span>
+                </div>
+                <div class="payment-item">
+                    <span class="payment-icon">PP</span>
+                    <span class="payment-label">PayPal</span>
+                </div>
+                <div class="payment-item">
+                    <span class="payment-icon">TR</span>
+                    <span class="payment-label">Transferencia</span>
+                </div>
+                <div class="payment-item">
+                    <span class="payment-icon">MP</span>
+                    <span class="payment-label">Mercado Pago</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="section-container">
+            <h2 class="section-title">TESTIMONIOS</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal from-bottom">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">MarkThings transformó completamente nuestra presencia digital. El equipo es profesional, creativo y entrega siempre a tiempo.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">MG</div>
+                        <div>
+                            <span class="author-name">María González</span>
+                            <span class="author-company">CEO, TechCorp</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal from-bottom">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">Increíble trabajo de branding. Nuestra marca ahora tiene una identidad visual que realmente nos representa.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">CR</div>
+                        <div>
+                            <span class="author-name">Carlos Rodríguez</span>
+                            <span class="author-company">Director, NovaLabs</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal from-bottom">
+                    <span class="testimonial-quote">"</span>
+                    <p class="testimonial-text">El manejo de redes sociales cambió nuestro negocio. Engagement masivo y conversión excelente.</p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">AM</div>
+                        <div>
+                            <span class="author-name">Ana Martínez</span>
+                            <span class="author-company">Fundadora, PulseStudio</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-content">
+                <div class="footer-logo">MARKTHINGS</div>
+                <div class="footer-tagline">Marketing para el Futuro</div>
+                <div class="footer-links">
+                    <a href="index.html">Inicio</a>
+                    <a href="portfolio.html">Portafolio</a>
+                    <a href="contactanos.html">Contacto</a>
+                </div>
+                <div class="footer-social">
+                    <a href="#">IG</a>
+                    <a href="#">TW</a>
+                    <a href="#">LI</a>
+                    <a href="#">YT</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 MarkThings. Ag Studio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
